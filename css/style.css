@@ -593,6 +593,10 @@ details.day-group > .section-heading:focus-visible {
     min-height: 72px;
   }
 
+  .event-card--school {
+    grid-template-columns: minmax(0, 1fr) 32px;
+  }
+
   .event-time {
     font-size: 13px;
   }
